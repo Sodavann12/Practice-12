@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practice 12</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/bootstrap.css">
+    <style>
+        .navbar  .navbar-brand{
+            font-size: 28px;
+            color: gray;
+        }
+        .navbar  .navbar-brand img{
+            width: 30px;
+            height: 30px;
+            object-fit: cover;
+        }
+        .navbar .navbar-nav .nav-item .nav-link{
+            padding-inline: 20px;
+            border-radius: 10px;
+        }
+        .navbar .navbar-nav .nav-item:hover .nav-link{
+            background-color: #ddd;
+        }
+        i{
+            color: gray;
+            margin-right: 8px;
+        }
+        .fa-chevron-right{
+            float: right;
+        }
+        .dropdown{
+            position: relative;
+        }
+        .dropdown .dropdown-menu{
+            width: 250px;
+            margin-top: 30px;
+            position: absolute;
+            top: 108%;
+        }
+        .dropdown .dropdown-menu::before{
+            content: "";
+            width: 40px;
+            height: 40px;
+            background-color: #fff;
+            position: absolute;
+            top: -20px;
+            left: 20px;
+            transform: rotate(45deg);
+            border-radius: 3px;
+            border-top: 1px solid gray;
+            border-left: 1px solid gray;
+            margin-bottom: 10px;
+        }
+        .dropdown:hover .dropdown-menu{
+            display: block;
+        }
+        .hidden-element{
+            width: 100px;
+            height: 40px;
+            position: absolute;
+            top: 100%;
+        }
+        .right-dropdown{
+            position: relative;
+        }
+        .right-dropdown-menu{
+            border: 1px solid gray;
+            border-radius: 10px;
+            position: absolute;
+            left: 100%;
+            display: none;
+            top: 0;
+        }
+        .right-dropdown-menu .dropdown-item{
+            width: 100%;
+            border-radius: 10px;
+        }
+        .right-dropdown:hover .right-dropdown-menu{
+            display: block;
+        }
+
+        .navbar .icons-gp{
+            list-style-type: none;
+            display: flex;
+            align-items: center;
+            color: gray;
+        }
+        .navbar .icons-gp .icon{
+            font-size: 20px;
+            padding-inline: 5px;
+        }
+        .navbar .icons-gp .icon .fa-sun{
+            font-size: 17px;
+            padding: 10px;
+            background-color: #fcd792;
+            color: orange;
+            border-radius: 100%;
+        }
+        .navbar .icons-gp .icon .fa-user{
+            font-size: 17px;
+            padding: 10px;
+            background-color: #ddd;
+            border-radius: 100%;
+        }
+        .navbar .icons-gp .icon:hover{
+            color: orange;
+        }
+    </style>
+</head>
+<body>
+    
+    <header>
+        <nav class="navbar navbar-expand-lg bg-light">
+            <div class="container">
+                <a class="navbar-brand" href="#">
+                    <img src="assets/image/logo.png" alt="">
+                    phoenix
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="#">
+                                <i class="fa-solid fa-chart-pie"></i>
+                                Home
+                            </a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link" href="#" data-bs-toggle="dropdown" aria-expanded="false">
+                                <i class="fa-solid fa-cube"></i>
+                                Apps
+                            </a>
+                            <div class="hidden-element"></div>
+                            <ul class="dropdown-menu" type="none">
+                                <li class="right-dropdown">
+                                    <a class="dropdown-item" href="#" data-bs-toggle="dropdown" aria-expanded="false">
+                                        <i class="fa-solid fa-cart-shopping"></i>
+                                        <span>E Commerce</span>
+                                        <i class="fa-solid fa-chevron-right"></i>
+                                    </a>
+                                    <ul class="right-dropdown-menu" type="none">
+                                        <li><a class="dropdown-item" href="#">Admin</a></li>
+                                        <li><a class="dropdown-item" href="#">Customer</a></li>
+                                    </ul>
+                            </li>
+                                <li><a class="dropdown-item" href="#">
+                                    <i class="fa-solid fa-phone"></i>
+                                    <span>CRM</span>
+                                    <i class="fa-solid fa-chevron-right"></i>
+                                </a></li>
+                                <li><a class="dropdown-item" href="#">
+                                    <i class="fa-solid fa-file"></i>
+                                    <span>Project managment</span>
+                                    <i class="fa-solid fa-chevron-right"></i>
+                                </a></li>
+                                <li><a class="dropdown-item" href="#">
+                                    <i class="fa-solid fa-message"></i>
+                                    <span>Chats</span>
+                                </a></li>
+                                <li><a class="dropdown-item" href="#">
+                                    <i class="fa-solid fa-envelope"></i>
+                                    <span>Emails</span>
+                                    <i class="fa-solid fa-chevron-right"></i>
+                                </a></li>
+                                <li><a class="dropdown-item" href="#">
+                                    <i class="fa-solid fa-bookmark"></i>
+                                    <span>Events</span>
+                                    <i class="fa-solid fa-chevron-right"></i>
+                                </a></li>
+                                <li><a class="dropdown-item" href="#">
+                                    <i class="fa-solid fa-book"></i>
+                                    <span>Kanban</span>
+                                    <i class="fa-solid fa-chevron-right"></i>
+                                </a></li>
+                                <li><a class="dropdown-item" href="#">
+                                    <i class="fa-solid fa-share-nodes"></i>
+                                    <span>Social</span>
+                                    <i class="fa-solid fa-chevron-right"></i>
+                                </a></li>
+                                <li><a class="dropdown-item" href="#">
+                                    <i class="fa-solid fa-calendar"></i>
+                                    <span>Calendar</span>
+                                </a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">
+                                <i class="fa-solid fa-pager"></i>
+                                Pages</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">
+                                <i class="fa-solid fa-puzzle-piece"></i>
+                                Modules</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">
+                                <i class="fa-solid fa-table-list"></i>
+                                Document</a>
+                        </li>
+                    </ul>
+                    <ul class="icons-gp">
+                        <li class="icon">
+                            <i class="fa-regular fa-sun"></i>
+                        </li>
+                        <li class="icon">
+                            <i class="fa-solid fa-magnifying-glass"></i>
+                        </li>
+                        <li class="icon">
+                            <i class="fa-solid fa-bell"></i>
+                        </li>
+                        <li class="icon">
+                            <i class="fa-solid fa-list-ul"></i>
+                        </li>
+                        <li class="icon">
+                            <i class="fa-solid fa-user"></i>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <script src="assets/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
